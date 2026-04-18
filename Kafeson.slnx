@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Kafeson.Shared/Kafeson.Shared.csproj" />
+  <Project Path="KafesonApp/KafesonApp.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
